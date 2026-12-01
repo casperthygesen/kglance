@@ -1,8 +1,8 @@
 import { Events } from "@wailsio/runtime";
-import { State as MemoryState } from "../bindings/github.com/cthtrifork/kglance/internal/memory/service.js";
-import { State as UpdateState } from "../bindings/github.com/cthtrifork/kglance/internal/osupdate/service.js";
-import { Hide, Info } from "../bindings/github.com/cthtrifork/kglance/internal/popup/service.js";
-import { State } from "../bindings/github.com/cthtrifork/kglance/internal/power/service.js";
+import { State as MemoryState } from "../bindings/github.com/casperthygesen/kglance/internal/memory/service.js";
+import { State as UpdateState } from "../bindings/github.com/casperthygesen/kglance/internal/osupdate/service.js";
+import { Hide, Info } from "../bindings/github.com/casperthygesen/kglance/internal/popup/service.js";
+import { State } from "../bindings/github.com/casperthygesen/kglance/internal/power/service.js";
 import { demoMemory, demoState, demoUpdate } from "./demo.js";
 import { describeMemory, describePower, describeUpdate } from "./format.js";
 

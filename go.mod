@@ -1,4 +1,4 @@
-module github.com/cthtrifork/kglance
+module github.com/casperthygesen/kglance
 
 go 1.27.0
 

@@ -224,8 +224,8 @@ jobs:
           dnf install -y dist/*.rpm
           rpm -qi kglance
           kglance --version
-          test -f /etc/xdg/autostart/io.github.cthtrifork.kglance.desktop
-          test -f /usr/share/applications/io.github.cthtrifork.kglance.desktop
+          test -f /etc/xdg/autostart/io.github.casperthygesen.kglance.desktop
+          test -f /usr/share/applications/io.github.casperthygesen.kglance.desktop
 
       - name: Keep the binary and the rpm for reviewers
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

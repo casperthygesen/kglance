@@ -8,11 +8,11 @@ A small pill above the footer shows the OS update state. When a new image is sta
 
 Inspired by [Lusan-sapkota/KGlance](https://github.com/Lusan-sapkota/KGlance), and much simpler: one Go binary, no world clock, no calendar, no notification history.
 
-![screenshot of the widget](https://github.com/cthtrifork/kglance/blob/bot/update-screenshots/screenshots/popup-battery-light.png)
+![screenshot of the widget](https://github.com/casperthygesen/kglance/blob/bot/update-screenshots/screenshots/popup-battery-light.png)
 
 ## Requirements
 
-Fedora 44 with KDE Plasma 6 on Wayland is the only supported platform. KGlance is built for one specific target, the author's own machines: a Fedora 44 KDE desktop installed as a bootc (image-based, ostree) system, from [homeserver-bootc](https://github.com/cthtrifork/homeserver-bootc). It also works on a regular package-based Fedora 44 KDE, except for the OS update pill, which needs `rpm-ostree` and shows `OS update status unavailable` without it.
+Fedora 44 with KDE Plasma 6 on Wayland is the only supported platform. KGlance is built for one specific target, the author's own machines: a Fedora 44 KDE desktop installed as a bootc (image-based, ostree) system, from [homeserver-bootc](https://github.com/casperthygesen/homeserver-bootc). It also works on a regular package-based Fedora 44 KDE, except for the OS update pill, which needs `rpm-ostree` and shows `OS update status unavailable` without it.
 
 - **KDE Plasma** provides the global shortcut (KGlobalAccel). On another desktop the popup still works through `kglance --toggle`, but there is no built-in shortcut.
 - **gtk4-layer-shell** lets the compositor centre the popup on the active screen, which Wayland does not allow an ordinary window to do. Without it (or on X11) the popup falls back to a plain window that is centred by the toolkit and hides when it loses focus.
@@ -22,14 +22,14 @@ Fedora 44 with KDE Plasma 6 on Wayland is the only supported platform. KGlance i
 
 ## Install
 
-Each [release](https://github.com/cthtrifork/kglance/releases) has two files plus `SHA256SUMS` and an SBOM:
+Each [release](https://github.com/casperthygesen/kglance/releases) has two files plus `SHA256SUMS` and an SBOM:
 
 - `kglance-<version>-1.x86_64.rpm` (for example `kglance-0.0.1-1.x86_64.rpm`): recommended. `sudo dnf install ./kglance-*.rpm` pulls in GTK4, WebKitGTK 6 and gtk4-layer-shell, and adds the launcher entry and an autostart entry (`kglance --background`, so the shortcut works after login).
 - `kglance_linux_amd64`: the bare binary. Install `gtk4`, `webkitgtk6.0`, `libsoup3` and `gtk4-layer-shell` yourself.
 
 To build it yourself instead, run `make rpm` (see below).
 
-Both files carry signed build-provenance attestations; verify one with `gh attestation verify <file> --repo cthtrifork/kglance`.
+Both files carry signed build-provenance attestations; verify one with `gh attestation verify <file> --repo casperthygesen/kglance`.
 
 ## Use
 
@@ -44,13 +44,13 @@ There is no configuration file.
 
 Run `kglance` from a terminal; it logs why a part is unavailable.
 
-- **No shortcut under "KGlance" in System Settings:** the launcher entry (`io.github.cthtrifork.kglance.desktop`) must be installed, which the rpm does. The log line is `global shortcut unavailable`.
+- **No shortcut under "KGlance" in System Settings:** the launcher entry (`io.github.casperthygesen.kglance.desktop`) must be installed, which the rpm does. The log line is `global shortcut unavailable`.
 - **The popup is not centred:** layer-shell is missing or unsupported (`no layer-shell, using a plain window`). Install `gtk4-layer-shell`.
 - **"On AC" on a laptop:** UPower is not reachable (`power status unavailable`).
 
 ## Screenshots
 
-Screenshots are never committed. Every pull request that touches the frontend gets a comment with the popup rendered in each demo state (battery, charging, low battery, no battery; light, and dark for one of them), and the draft pull request [Screenshots preview](https://github.com/cthtrifork/kglance/pulls?q=is%3Apr+Screenshots+preview) shows the ones from `main` in its Files changed tab.
+Screenshots are never committed. Every pull request that touches the frontend gets a comment with the popup rendered in each demo state (battery, charging, low battery, no battery; light, and dark for one of them), and the draft pull request [Screenshots preview](https://github.com/casperthygesen/kglance/pulls?q=is%3Apr+Screenshots+preview) shows the ones from `main` in its Files changed tab.
 
 ## Develop
 
