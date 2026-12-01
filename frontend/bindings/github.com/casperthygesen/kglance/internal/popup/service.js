@@ -21,7 +21,7 @@ import * as $models from "./models.js";
  * @returns {$CancellablePromise<void>}
  */
 export function Hide() {
-    return $Call.ByID(3456908912);
+    return $Call.ByID(3155919901);
 }
 
 /**
@@ -29,7 +29,7 @@ export function Hide() {
  * @returns {$CancellablePromise<$models.Info>}
  */
 export function Info() {
-    return $Call.ByID(3741738380).then(/** @type {($result: any) => any} */(($result) => {
+    return $Call.ByID(3856306421).then(/** @type {($result: any) => any} */(($result) => {
         return $$createType0($result);
     }));
 }
