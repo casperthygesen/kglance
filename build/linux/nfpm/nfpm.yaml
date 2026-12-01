@@ -12,8 +12,8 @@ maintainer: KGlance maintainers <noreply@users.noreply.github.com>
 description: |-
   A tiny popup for KDE Plasma: press a shortcut and see the time, the date
   and the power status. Escape or a click outside closes it.
-vendor: cthtrifork
-homepage: https://github.com/cthtrifork/kglance
+vendor: casperthygesen
+homepage: https://github.com/casperthygesen/kglance
 license: MIT
 
 contents:
@@ -21,14 +21,14 @@ contents:
     dst: /usr/bin/kglance
     file_info:
       mode: 0755
-  - src: ./build/linux/io.github.cthtrifork.kglance.desktop
-    dst: /usr/share/applications/io.github.cthtrifork.kglance.desktop
+  - src: ./build/linux/io.github.casperthygesen.kglance.desktop
+    dst: /usr/share/applications/io.github.casperthygesen.kglance.desktop
   # Starts the app at login, for every user; a user switches it off in System Settings -> Autostart.
   - src: ./build/linux/kglance-autostart.desktop
-    dst: /etc/xdg/autostart/io.github.cthtrifork.kglance.desktop
+    dst: /etc/xdg/autostart/io.github.casperthygesen.kglance.desktop
     type: config|noreplace
-  - src: ./build/linux/io.github.cthtrifork.kglance.svg
-    dst: /usr/share/icons/hicolor/scalable/apps/io.github.cthtrifork.kglance.svg
+  - src: ./build/linux/io.github.casperthygesen.kglance.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/io.github.casperthygesen.kglance.svg
   - src: ./LICENSE
     dst: /usr/share/licenses/kglance/LICENSE
   - src: ./README.md

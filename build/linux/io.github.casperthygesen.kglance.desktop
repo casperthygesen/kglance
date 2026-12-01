@@ -5,13 +5,13 @@ Name=KGlance
 GenericName=Clock and battery popup
 Comment=A glance at the time, the date and the battery
 Exec=/usr/bin/kglance
-Icon=io.github.cthtrifork.kglance
+Icon=io.github.casperthygesen.kglance
 Terminal=false
 Categories=Utility;
 Keywords=clock;time;date;battery;power;popup;
 StartupNotify=false
 # Matches the GTK application id the app sets (main.go), which is the Wayland app_id; the file name must be the same id.
-StartupWMClass=io.github.cthtrifork.kglance
+StartupWMClass=io.github.casperthygesen.kglance
 # KGlobalAccel treats a component named after an installed .desktop file as a launcher: when its
 # shortcut is pressed it runs the desktop action of the same name and sends no D-Bus signal to the
 # app. So the global shortcut is this action, which hands `--toggle` to the running instance (or

@@ -31,7 +31,7 @@ Why an App and not `GITHUB_TOKEN`: PRs and pushes made with `GITHUB_TOKEN` start
 
 ## Renovate
 
-Self-hosted ([renovatebot/github-action](https://github.com/renovatebot/github-action)), repo config in `.github/renovate.json5` and global options in `.github/workflows/renovate-config.js`. The in-cluster Renovate in `cthtrifork/talos-gitops` reads the same repo config and has its own global config (keep the two in step).
+Self-hosted ([renovatebot/github-action](https://github.com/renovatebot/github-action)), repo config in `.github/renovate.json5` and global options in `.github/workflows/renovate-config.js`. The in-cluster Renovate in `casperthygesen/talos-gitops` reads the same repo config and has its own global config (keep the two in step).
 
 - Updates Go modules, the frontend npm packages, SHA-pinned Actions, the Fedora container digest, the Go and Node versions in `.tool-versions`, and anything marked `# renovate: datasource=<ds> depName=<name>` (the Makefile tool versions, yamllint, zizmor, Trivy, govulncheck, the Renovate version).
 - A release must be 2 days old first. Patch and digest updates automerge once CI is green (so require the CI checks in the branch rules); minors are grouped per ecosystem; Go, Node, Wails and the Fedora release are reviewed by hand. Vite 8 is held back (its native bundler crashes on CPUs without AVX2) and Fedora stays on 44 until you decide otherwise.

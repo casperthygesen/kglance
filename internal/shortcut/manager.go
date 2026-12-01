@@ -23,7 +23,7 @@ import (
 // Identity of the action in KGlobalAccel.
 const (
 	// Component is the desktop file id; KDE uses it to find the app's name and icon.
-	Component     = "io.github.cthtrifork.kglance.desktop"
+	Component     = "io.github.casperthygesen.kglance.desktop"
 	ComponentName = "KGlance"
 	Action        = "toggle"
 	ActionName    = "Toggle KGlance"

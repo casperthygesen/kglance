@@ -1,7 +1,7 @@
 name: Update branches
 
 # Keeps the repository owner's open pull requests current with main: after every push to main, each
-# open PR by the owner (cthtrifork; this is a personal account) whose branch is behind main gets main
+# open PR by the owner (casperthygesen; this is a personal account) whose branch is behind main gets main
 # merged into it (GitHub's "Update branch" button, through the API), so CI runs again on the result
 # and the PR stays mergeable under "Require branches to be up to date". Personal accounts have no
 # merge queue, and GitHub has no setting that does this.
