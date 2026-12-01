@@ -5,8 +5,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/cthtrifork/kglance/internal/gtkstyle"
-	"github.com/cthtrifork/kglance/internal/layershell"
+	"github.com/casperthygesen/kglance/internal/gtkstyle"
+	"github.com/casperthygesen/kglance/internal/layershell"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/events"
 )

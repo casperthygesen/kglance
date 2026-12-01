@@ -12,20 +12,20 @@ import (
 	"slices"
 	"sync/atomic"
 
-	"github.com/cthtrifork/kglance/internal/layershell"
-	"github.com/cthtrifork/kglance/internal/memory"
-	"github.com/cthtrifork/kglance/internal/osupdate"
-	"github.com/cthtrifork/kglance/internal/popup"
-	"github.com/cthtrifork/kglance/internal/power"
-	"github.com/cthtrifork/kglance/internal/shortcut"
-	"github.com/cthtrifork/kglance/internal/version"
+	"github.com/casperthygesen/kglance/internal/layershell"
+	"github.com/casperthygesen/kglance/internal/memory"
+	"github.com/casperthygesen/kglance/internal/osupdate"
+	"github.com/casperthygesen/kglance/internal/popup"
+	"github.com/casperthygesen/kglance/internal/power"
+	"github.com/casperthygesen/kglance/internal/shortcut"
+	"github.com/casperthygesen/kglance/internal/version"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/events"
 )
 
 // appID is the GTK application id, the Wayland app_id and the single-instance key. It must equal the
 // name of the .desktop file in build/linux (without the extension).
-const appID = "io.github.cthtrifork.kglance"
+const appID = "io.github.casperthygesen.kglance"
 
 //go:embed all:frontend/dist
 var assets embed.FS
