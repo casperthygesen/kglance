@@ -84,7 +84,7 @@ jobs:
           ignore-unfixed: true
           exit-code: '1'
           # renovate: datasource=github-releases depName=aquasecurity/trivy
-          version: v0.76.2
+          version: v0.77.0
 
   npm-audit:
     name: npm audit (frontend runtime dependencies)
