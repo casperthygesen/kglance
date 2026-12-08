@@ -132,7 +132,7 @@ jobs:
     # The binary loads GTK4 and WebKitGTK at run time, so the container decides which libraries the
     # rpm is checked against, and Fedora 44 is the only supported platform.
     runs-on: ubuntu-latest
-    container: registry.fedoraproject.org/fedora:44@sha256:f08613fffc95f5c85c019b2f4ac9e9fb9bb84b9cfd59275671b84169567b157e
+    container: registry.fedoraproject.org/fedora:44@sha256:db99246427f7ed618f836363686e0aae7397821493e6cbf35f4edf06348b2683
     timeout-minutes: 25
     steps:
       - name: Install tools and the runtime libraries
