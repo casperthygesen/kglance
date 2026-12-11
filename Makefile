@@ -31,7 +31,7 @@ NPM_CI := npm ci --ignore-scripts --no-audit --no-fund
 
 # Tool versions. Renovate keeps them current through the `# renovate:` comments (.github/renovate.json5).
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-GOLANGCI_LINT_VERSION := v2.15.0
+GOLANGCI_LINT_VERSION := v2.16.0
 # renovate: datasource=go depName=golang.org/x/tools
 GOIMPORTS_VERSION := v0.53.0
 
